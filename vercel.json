@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build:browser",
+  "outputDirectory": "dist-web",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
