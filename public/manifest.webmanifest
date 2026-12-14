@@ -1,0 +1,25 @@
+{
+  "name": "Sierra Leone: Stories & History",
+  "short_name": "Sierra Leone",
+  "description": "An interactive documentary journey through Sierra Leone's history.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1914",
+  "theme_color": "#0a1914",
+  "icons": [
+    {
+      "src": "/icons/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
